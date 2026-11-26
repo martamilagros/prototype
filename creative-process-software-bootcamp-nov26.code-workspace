@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "../creative-process-software-bootcamp-nov26"
+		},
+		{
+			"name": "prototype",
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "prototype"
+	}
+}

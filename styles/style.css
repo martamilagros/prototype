@@ -121,4 +121,9 @@ footer {
     height: 14rem;
   }
 }
+.film-card--selected {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 1rem rgba(179, 58, 47, 0.18);
+}
+
 
